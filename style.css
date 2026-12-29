@@ -434,6 +434,8 @@ body {
   box-shadow: 0 24px 60px rgba(229, 9, 20, 0.35);
   float: right;
   margin: 8px 0 28px 42px;
+  height: auto;
+  max-width: 270px;
   width: min(270px, 34vw);
 }
 
