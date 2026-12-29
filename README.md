@@ -12,6 +12,7 @@ This portfolio introduces my education, skills and projects. I am pursuing B.Tec
 - About, Skills, Projects and Contact sections
 - Mobile navigation menu
 - Red and black theme with a light theme toggle
+- Custom combined TJ logo in the navigation, hero section and browser icon
 - Typing effect in the hero section
 - Scroll reveal animations and a scrolling skills strip
 - Theme choice saved in the browser with `localStorage`

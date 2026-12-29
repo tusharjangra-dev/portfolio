@@ -70,7 +70,10 @@ body {
 }
 
 .logo {
+  align-items: center;
   color: var(--text);
+  display: inline-flex;
+  gap: 10px;
   font-size: 1.8rem;
   font-weight: 900;
   letter-spacing: -0.04em;
@@ -415,5 +418,35 @@ body {
   .skills-grid,
   .projects-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+
+.logo img {
+  border-radius: 10px;
+  height: 42px;
+  width: 42px;
+}
+
+.hero-logo {
+  animation: floatLogo 4s ease-in-out infinite;
+  border-radius: 32px;
+  box-shadow: 0 24px 60px rgba(229, 9, 20, 0.35);
+  float: right;
+  margin: 8px 0 28px 42px;
+  width: min(270px, 34vw);
+}
+
+@keyframes floatLogo {
+  0%, 100% { transform: translateY(0) rotate(-1deg); }
+  50% { transform: translateY(-12px) rotate(1deg); }
+}
+
+@media (max-width: 760px) {
+  .hero-logo {
+    display: block;
+    float: none;
+    margin: 0 auto 34px;
+    width: min(210px, 62vw);
   }
 }

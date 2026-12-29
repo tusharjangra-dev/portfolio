@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title desc">
+  <title id="title">TJ logo</title>
+  <desc id="desc">Combined T and J monogram for Tushar Jangra in red, white and black.</desc>
+  <defs>
+    <linearGradient id="redGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ff3b47"/>
+      <stop offset="100%" stop-color="#c40010"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#3a0509"/>
+      <stop offset="100%" stop-color="#070708"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="14" y="14" width="372" height="372" rx="82" fill="url(#glow)" stroke="#e50914" stroke-width="6"/>
+
+  <!-- T -->
+  <path d="M72 104 H258 V148 H190 V304 H140 V148 H72 Z" fill="url(#redGradient)"/>
+
+  <!-- J, overlapping the T to form one combined TJ mark -->
+  <path d="M300 104 V248 C300 292 272 316 232 316 C196 316 174 294 172 258"
+        fill="none" stroke="#ffffff" stroke-width="42" stroke-linecap="round"/>
+  <circle cx="300" cy="104" r="21" fill="#ffffff"/>
+
+  <!-- Red slash accent -->
+  <path d="M96 332 L304 332" stroke="#e50914" stroke-width="8" stroke-linecap="round"/>
+</svg>
