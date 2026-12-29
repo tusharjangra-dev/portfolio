@@ -31,9 +31,11 @@
 
   <main>
     <section class="hero container" id="home">
+      <p class="badge"><span class="badge-dot"></span> Open to learning opportunities &amp; internships</p>
       <p class="eyebrow">Hello, I'm</p>
-      <h1>Tushar Jangra</h1>
+      <h1>Tushar <span class="accent-text">Jangra</span></h1>
       <h2>BTech CSE (Pursuing) at SAITM, Gurugram</h2>
+      <p class="typing-line">I am into <span id="typingText">DSA &amp; Coding</span><span class="cursor">|</span></p>
       <p class="hero-text">
         I am learning DSA, coding and web development, and building small
         projects with HTML, CSS and JavaScript.
@@ -47,7 +49,18 @@
       </div>
     </section>
 
-    <section class="section container" id="about">
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track">
+        <span>HTML</span><span>✦</span><span>CSS</span><span>✦</span>
+        <span>JavaScript</span><span>✦</span><span>DSA</span><span>✦</span>
+        <span>Git &amp; GitHub</span><span>✦</span><span>Web Development</span><span>✦</span>
+        <span>HTML</span><span>✦</span><span>CSS</span><span>✦</span>
+        <span>JavaScript</span><span>✦</span><span>DSA</span><span>✦</span>
+        <span>Git &amp; GitHub</span><span>✦</span><span>Web Development</span><span>✦</span>
+      </div>
+    </div>
+
+    <section class="section container reveal" id="about">
       <h2 class="section-title">About Me</h2>
       <div class="card">
         <p>
@@ -62,7 +75,7 @@
       </div>
     </section>
 
-    <section class="section container" id="skills">
+    <section class="section container reveal" id="skills">
       <h2 class="section-title">Skills</h2>
       <div class="skills-grid">
         <article class="card skill-card">
@@ -94,7 +107,7 @@
       </div>
     </section>
 
-    <section class="section container" id="projects">
+    <section class="section container reveal" id="projects">
       <h2 class="section-title">Projects</h2>
       <div class="projects-grid">
         <article class="card project-card">
@@ -130,7 +143,7 @@
       </div>
     </section>
 
-    <section class="section container" id="contact">
+    <section class="section container reveal" id="contact">
       <h2 class="section-title">Contact</h2>
       <div class="card contact-card">
         <p>I am open to learning opportunities, internships and remote work.</p>

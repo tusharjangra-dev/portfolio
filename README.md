@@ -1,6 +1,6 @@
 # Portfolio Website
 
-A responsive personal portfolio website for Tushar Jangra, built with HTML, CSS and JavaScript.
+A responsive personal portfolio website for Tushar Jangra in a red and black theme, built with HTML, CSS and JavaScript.
 
 ## About the project
 
@@ -11,7 +11,9 @@ This portfolio introduces my education, skills and projects. I am pursuing B.Tec
 - Responsive layout for mobile and desktop
 - About, Skills, Projects and Contact sections
 - Mobile navigation menu
-- Light and dark theme toggle
+- Red and black theme with a light theme toggle
+- Typing effect in the hero section
+- Scroll reveal animations and a scrolling skills strip
 - Theme choice saved in the browser with `localStorage`
 - Links to my GitHub profile and DSA practice repository
 
@@ -32,8 +34,9 @@ No installation or build step is needed.
 
 - Creating a semantic HTML page structure
 - Building a responsive layout with CSS Grid and media queries
-- Using CSS variables for light and dark themes
+- Using CSS variables, gradients and animations for a red and black theme
 - Handling click events with JavaScript
+- Building a typing effect and scroll reveal animations with JavaScript
 - Saving a user preference with `localStorage`
 
 ## Connect
