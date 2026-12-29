@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Tushar Jangra, BTech CSE (Pursuing) at SAITM, Gurugram. DSA, coding and web development with HTML, CSS and JavaScript." />
+  <title>Tushar Jangra | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="logo" href="#home">TJ<span>.</span></a>
+
+      <button class="menu-button" id="menuButton" aria-label="Open menu" aria-expanded="false">
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="theme-button" id="themeButton" aria-label="Switch colour theme">
+        🌙
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <p class="eyebrow">Hello, I'm</p>
+      <h1>Tushar Jangra</h1>
+      <h2>BTech CSE (Pursuing) at SAITM, Gurugram</h2>
+      <p class="hero-text">
+        I am learning DSA, coding and web development, and building small
+        projects with HTML, CSS and JavaScript.
+      </p>
+
+      <div class="hero-actions">
+        <a class="button primary" href="#projects">View Projects</a>
+        <a class="button" href="https://github.com/tusharjangra-dev" target="_blank" rel="noreferrer">
+          GitHub Profile
+        </a>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <h2 class="section-title">About Me</h2>
+      <div class="card">
+        <p>
+          I'm pursuing B.Tech in Computer Science &amp; Engineering at
+          St. Andrews Institute of Technology &amp; Management (SAITM), Gurugram.
+        </p>
+        <p>
+          My main interests are DSA, coding and web development. I am also
+          exploring Cloud Computing, DevOps and Cybersecurity, with a
+          long-term goal of building an international career.
+        </p>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <h2 class="section-title">Skills</h2>
+      <div class="skills-grid">
+        <article class="card skill-card">
+          <h3>Web Development</h3>
+          <ul class="tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+        </article>
+
+        <article class="card skill-card">
+          <h3>Problem Solving</h3>
+          <ul class="tags">
+            <li>DSA</li>
+            <li>Coding Practice</li>
+            <li>Git &amp; GitHub</li>
+          </ul>
+        </article>
+
+        <article class="card skill-card">
+          <h3>Exploring</h3>
+          <ul class="tags">
+            <li>Cloud Computing</li>
+            <li>DevOps</li>
+            <li>Cybersecurity</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <h2 class="section-title">Projects</h2>
+      <div class="projects-grid">
+        <article class="card project-card">
+          <h3>Portfolio Website</h3>
+          <p>
+            A responsive personal portfolio built with HTML, CSS and
+            JavaScript, with a mobile menu and light/dark theme toggle.
+          </p>
+          <ul class="tags">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+          </ul>
+          <a href="https://github.com/tusharjangra-dev/portfolio" target="_blank" rel="noreferrer">
+            View on GitHub →
+          </a>
+        </article>
+
+        <article class="card project-card">
+          <h3>DSA Practice</h3>
+          <p>
+            My Data Structures and Algorithms practice repository, where I
+            add solutions topic by topic with short explanations.
+          </p>
+          <ul class="tags">
+            <li>DSA</li>
+            <li>Problem Solving</li>
+          </ul>
+          <a href="https://github.com/tusharjangra-dev/dsa-practice" target="_blank" rel="noreferrer">
+            View on GitHub →
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container" id="contact">
+      <h2 class="section-title">Contact</h2>
+      <div class="card contact-card">
+        <p>I am open to learning opportunities, internships and remote work.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="mailto:jangratushar770@gmail.com">Email Me</a>
+          <a class="button" href="https://github.com/tusharjangra-dev" target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Tushar Jangra · Built with HTML, CSS and JavaScript</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
